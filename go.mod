@@ -3,7 +3,7 @@ module github.com/hujm2023/go-sms-protocol
 go 1.20
 
 require (
-	github.com/bytedance/gopkg v0.1.4
+	github.com/bytedance/gopkg v0.2.0
 	github.com/cloudwego/netpoll v0.7.5
 	github.com/stretchr/testify v1.12.1
 	github.com/valyala/bytebufferpool v1.0.0
